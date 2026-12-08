@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pisces Steel | Kilgore, Texas</title>
+<style>
+:root {
+  --navy: #101c32;
+  --orange: #eea000;
+  --white: #ffffff;
+  --gray: #f4f5f7;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--navy);
+}
+header {
+  background: var(--navy);
+  color: white;
+  padding: 20px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+.logo { font-size: 21px; font-weight: 800; letter-spacing: 3px; }
+.logo span { color: var(--orange); }
+nav { display: flex; gap: 22px; flex-wrap: wrap; }
+nav a {
+  color: white; text-decoration: none;
+  font-size: 12px; font-weight: bold;
+}
+nav a:hover { color: var(--orange); }
+.quote {
+  background: var(--orange); color: var(--navy);
+  padding: 12px 17px; text-decoration: none;
+  font-size: 12px; font-weight: bold;
+}
+.hero {
+  background: linear-gradient(110deg,#111d33,#26364b);
+  min-height: 490px;
+  display: flex; align-items: center;
+  justify-content: center; text-align: center;
+  padding: 65px 20px; color: white;
+}
+.hero-content { max-width: 760px; }
+.eyebrow {
+  color: var(--orange); font-size: 12px;
+  letter-spacing: 3px; font-weight: bold;
+}
+h1 { font-size: clamp(48px,8vw,88px); line-height: .98; margin: 24px 0; }
+.hero p { color: #d3d9e2; line-height: 1.8; font-size: 16px; }
+.hero-actions { margin-top: 30px; display: flex; gap: 15px; justify-content: center; flex-wrap: wrap; }
+.secondary { color: white; text-decoration: none; padding: 12px; font-size: 12px; font-weight: bold; }
+section { padding: 85px 7%; }
+.section-label { color: #c27e00; font-size: 12px; letter-spacing: 2px; font-weight: bold; }
+h2 { font-size: clamp(30px,4vw,48px); line-height: 1.1; margin: 15px 0; }
+.intro { max-width: 750px; line-height: 1.8; color: #526071; }
+.capabilities { background: var(--gray); }
+.cap-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 0; margin-top: 35px; }
+.cap { padding: 28px; border: 1px solid #d9dee5; min-height: 150px; }
+.cap strong { display: block; font-size: 15px; margin: 12px 0; }
+.cap p { color: #596576; font-size: 13px; line-height: 1.7; }
+.plus { color: var(--orange); font-size: 22px; }
+.contact { background: var(--navy); color: white; }
+.contact p { color: #c7d0dc; line-height: 1.8; }
+footer { background: #0b1424; color: #c4ccd8; padding: 35px 7%; font-size: 12px; }
+footer strong { color: white; }
+@media(max-width:750px) {
+  header { justify-content: center; }
+  nav { justify-content: center; }
+  .cap-grid { grid-template-columns: 1fr 1fr; }
+  section { padding: 60px 6%; }
+}
+@media(max-width:480px) {
+  .cap-grid { grid-template-columns: 1fr; }
+  nav { gap: 14px; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">PISCES <span>STEEL</span></div>
+  <nav>
+    <a href="#why">WHY PISCES</a>
+    <a href="#stock">STOCK</a>
+    <a href="#how">HOW IT WORKS</a>
+    <a href="#contact">CONTACT</a>
+    <a href="#workspace">WORKSPACE</a>
+  </nav>
+  <a class="quote" href="mailto:sales@piscessteel.com">REQUEST A QUOTE ↗</a>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-content">
+    <div class="eyebrow">KILGORE, TEXAS · STEEL STOCKING DISTRIBUTOR</div>
+    <h1>STOCKED.<br>CUT. SHIPPED.</h1>
+    <p>Plate, beam, channel, angle, tube and sheet held on the ground in Kilgore — backed by a sourcing network built to keep your project moving.</p>
+    <div class="hero-actions">
+      <a class="quote" href="mailto:sales@piscessteel.com">REQUEST A QUOTE ↗</a>
+      <a class="secondary" href="tel:9035220899">CALL THE DESK · (903) 522-0899</a>
+    </div>
+  </div>
+</section>
+
+<section id="why">
+  <div class="section-label">WHY PISCES</div>
+  <h2>WHAT WE DO THAT<br>THE BIG MILLS WON'T.</h2>
+  <p class="intro">Pisces Steel is built around the jobs that cannot wait a week for a mill shipment. Small lots, odd lengths, tight dates — that is the work we are set up for.</p>
+</section>
+
+<section class="capabilities" id="stock">
+  <div class="section-label">OUR CAPABILITIES</div>
+  <h2>STEEL. SOURCED AND READY.</h2>
+  <div class="cap-grid">
+    <div class="cap"><span class="plus">＋</span><strong>YARD STOCK, PLUS MILL REACH</strong><p>Local inventory backed by mill and partner-yard sourcing.</p></div>
+    <div class="cap"><span class="plus">＋</span><strong>SAME-DAY PULLS</strong><p>Qualifying orders released before 2 PM.</p></div>
+    <div class="cap"><span class="plus">＋</span><strong>CUT TO LENGTH</strong><p>Plate shearing, saw cutting and beam splitting.</p></div>
+    <div class="cap"><span class="plus">＋</span><strong>EIGHT MATERIAL FAMILIES</strong><p>Plate, beam, channel, angle, tube, sheet, bar and grating.</p></div>
+    <div class="cap"><span class="plus">＋</span><strong>EAST TEXAS DELIVERY</strong><p>Delivery throughout the East Texas region.</p></div>
+    <div class="cap"><span class="plus">＋</span><strong>ONE POINT OF CONTACT</strong><p>One coordinated contact from quote through delivery.</p></div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="section-label">HOW IT WORKS</div>
+  <h2>ONE DESK. FROM QUOTE TO TRUCK.</h2>
+  <p class="intro">Tell us what your project needs. We'll coordinate sourcing, processing and fulfillment to help get your material where it needs to be.</p>
+</section>
+
+<section class="contact" id="contact">
+  <div class="section-label">THE SALES DESK</div>
+  <h2>LET'S GET YOUR MATERIAL MOVING.</h2>
+  <p>7029 N State Highway 42<br>Kilgore, TX 75662</p>
+  <p><a style="color:white" href="tel:9035220899">(903) 522-0899</a><br>
+  <a style="color:white" href="mailto:sales@piscessteel.com">sales@piscessteel.com</a></p>
+</section>
+
+<section id="workspace">
+  <div class="section-label">EMPLOYEE ACCESS</div>
+  <h2>THE WORKSPACE.</h2>
+  <p class="intro">Authorized employee access to internal inventory, ongoing orders and company operations.</p>
+  <p><strong>Employee portal coming soon.</strong></p>
+</section>
+</main>
+
+<footer>
+  <strong>PISCES STEEL</strong><br><br>
+  Kilgore, Texas · (903) 522-0899<br>
+  sales@piscessteel.com<br><br>
+  © 2026 Pisces Steel. All rights reserved.
+</footer>
+</body>
+</html>
