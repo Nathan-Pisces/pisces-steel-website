@@ -69,8 +69,21 @@ h2 { font-size: clamp(30px,4vw,46px); line-height: 1.08; margin: 7px 0; }
 .cap strong { display: block; font-size: 14px; margin: 7px 0; }
 .cap p { color: #596576; font-size: 13px; line-height: 1.55; margin: 7px 0 0; }
 .plus { color: var(--orange); font-size: 22px; }
-.contact { background: var(--navy); color: white; }
-.contact p { color: #c7d0dc; line-height: 1.6; }\n.map-link { color: white; text-decoration: none; display: inline-block; }\n.map-link:hover { color: var(--orange); }\n.map-directions { display: inline-block; margin-top: 8px; color: var(--orange); font-size: 11px; font-weight: bold; letter-spacing: 1.2px; }
+.contact { background: var(--navy); color: white; padding: 0; }
+.contact-layout { display: grid; grid-template-columns: 1fr 1fr; align-items: stretch; }
+.contact-map { min-height: 410px; background: #e7e9ec; }
+.contact-map iframe { display: block; width: 100%; height: 100%; min-height: 410px; border: 0; filter: grayscale(1); }
+.contact-details { padding: 48px clamp(28px, 5vw, 72px); align-self: center; }
+.contact-details p { color: #c7d0dc; line-height: 1.7; margin: 22px 0; }
+.contact-details a { color: white; text-decoration: none; }
+.contact-details a:hover { color: var(--orange); }
+.contact-details .map-directions { display: inline-block; margin-top: 7px; color: var(--orange); font-size: 11px; font-weight: bold; letter-spacing: 1.2px; }
+.contact-details .quote { display: inline-block; margin-top: 8px; }
+@media(max-width:750px) {
+  .contact-layout { grid-template-columns: 1fr; }
+  .contact-map, .contact-map iframe { min-height: 300px; height: 300px; }
+  .contact-details { padding: 34px 6%; }
+}
 footer { background: #0b1424; color: #c4ccd8; padding: 24px 7%; font-size: 12px; }
 footer strong { color: white; }
 @media(max-width:750px) {
@@ -140,11 +153,19 @@ footer strong { color: white; }
 </section>
 
 <section class="contact" id="contact">
-  <div class="section-label">THE SALES DESK</div>
-  <h2>LET'S GET YOUR MATERIAL MOVING.</h2>
-  <p><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=7029+N+State+Highway+42%2C+Kilgore%2C+TX+75662" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">📍</span> 7029 N State Highway 42<br>Kilgore, TX 75662 <span class="map-directions">VIEW MAP &amp; GET DIRECTIONS ↗</span></a></p>
-  <p><a style="color:white" href="tel:9035220899">(903) 522-0899</a><br>
-  <a style="color:white" href="mailto:sales@piscessteel.com">sales@piscessteel.com</a></p>
+  <div class="contact-layout">
+    <div class="contact-map">
+      <iframe title="Map to Pisces Steel in Kilgore, Texas" src="https://maps.google.com/maps?q=7029%20N%20State%20Highway%2042%2C%20Kilgore%2C%20TX%2075662&z=15&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    </div>
+    <div class="contact-details">
+      <div class="section-label">THE SALES DESK</div>
+      <h2>TALK TO THE SALES DESK.</h2>
+      <p><span class="section-label">PHONE</span><br><a href="tel:9035220899">(903) 522-0899</a></p>
+      <p><span class="section-label">EMAIL</span><br><a href="mailto:sales@piscessteel.com">sales@piscessteel.com</a></p>
+      <p><span class="section-label">YARD</span><br><a href="https://www.google.com/maps/search/?api=1&query=7029+N+State+Highway+42%2C+Kilgore%2C+TX+75662" target="_blank" rel="noopener noreferrer">📍 7029 N State Highway 42, Kilgore, TX 75662<br><span class="map-directions">OPEN IN GOOGLE MAPS ↗</span></a></p>
+      <a class="quote" href="mailto:sales@piscessteel.com">REQUEST A QUOTE ↗</a>
+    </div>
+  </div>
 </section>
 
 <section id="workspace">
