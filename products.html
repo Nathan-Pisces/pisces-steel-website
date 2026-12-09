@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Products & Services | Pisces Steel</title>
+<style>
+:root{--bg:#10151e;--panel:#182334;--panel2:#202d40;--blue:#173d68;--orange:#eea000;--white:#f7f8fa;--muted:#c1cad5;--line:#405064}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif}
+header{background:#0b111b;border-bottom:1px solid #2c394b;padding:17px 6%;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+.logo{font-size:clamp(28px,3vw,38px);font-weight:900;letter-spacing:3px;color:#fff;text-decoration:none;white-space:nowrap}
+.logo span{color:var(--orange)}
+nav{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+nav a{color:#fff;text-decoration:none;font-size:12px;font-weight:bold}
+nav a:hover{color:var(--orange)}
+main{max-width:1160px;margin:0 auto;padding:38px 28px 48px}
+.intro{text-align:center;margin:4px auto 26px}
+.kicker{color:var(--orange);font-size:11px;letter-spacing:3px;font-weight:bold}
+h1{font-size:clamp(36px,5vw,58px);letter-spacing:1px;margin:9px 0 6px}
+.subtitle{color:var(--muted);font-size:16px;margin:0}
+.contact-strip{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);margin:25px auto 30px;max-width:900px}
+.contact-strip a{display:block;text-align:center;padding:15px 12px;color:var(--white);text-decoration:none;font-weight:bold}
+.contact-strip a+a{border-left:1px solid var(--line)}
+.contact-strip span{color:var(--orange)}
+h2{font-size:21px;text-align:center;margin:0 0 14px}
+.product-grid{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);margin-bottom:30px}
+.product-col{min-width:0}
+.product-col+.product-col{border-left:1px solid var(--line)}
+.product-col h3,.lower-panel h3{background:var(--blue);color:#fff;text-align:center;margin:0;padding:13px 10px;font-size:17px}
+.product-col ul{list-style:none;margin:0;padding:12px 20px 18px;min-height:260px}
+.product-col li{padding:5px 0;color:#e5e9ef;font-size:14px;line-height:1.35}
+.lower-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.lower-panel{border:1px solid var(--line);background:var(--panel)}
+.lower-panel ul{margin:0;padding:17px 24px 20px 42px}
+.lower-panel li{padding:4px 0;color:#e5e9ef;font-size:14px;line-height:1.5}
+.lower-panel li strong{color:#fff}
+.tagline{text-align:center;color:var(--muted);font-style:italic;margin:19px 0 0;font-size:14px}
+footer{background:#090e16;border-top:1px solid #263345;text-align:center;padding:20px;color:var(--muted);font-size:12px}
+footer strong{color:#fff;letter-spacing:2px}
+footer a{color:var(--orange);text-decoration:none}
+@media(max-width:700px){header{justify-content:center}nav{justify-content:center}.product-grid{grid-template-columns:1fr}.product-col+.product-col{border-left:0;border-top:1px solid var(--line)}.product-col ul{min-height:0}.lower-grid{grid-template-columns:1fr}.contact-strip{grid-template-columns:1fr}.contact-strip a+a{border-left:0;border-top:1px solid var(--line)}main{padding:30px 16px 38px}}
+</style>
+</head>
+<body>
+<header>
+<a class="logo" href="index.html">PISCES <span>STEEL</span></a>
+<nav>
+<a href="index.html">HOME</a>
+<a href="products.html">PRODUCTS &amp; SERVICES</a>
+<a href="index.html#contact">CONTACT</a>
+</nav>
+</header>
+<main>
+<div class="intro">
+<div class="kicker">PISCES INC. · KILGORE, TEXAS</div>
+<h1>PRODUCTS &amp; SERVICES</h1>
+<p class="subtitle">Your Comprehensive Steel Partner. Superior Service. Delivered.</p>
+</div>
+<div class="contact-strip">
+<a href="tel:9039844427">PHONE: <span>903-984-4427</span></a>
+<a href="mailto:sales@piscessteel.com">EMAIL: <span>sales@piscessteel.com</span></a>
+</div>
+<h2>PRODUCTS AVAILABLE</h2>
+<div class="product-grid">
+<div class="product-col">
+<h3>Carbon Steel</h3>
+<ul>
+<li>Angle</li><li>Flats</li><li>Plate: A36, 572-50, AR400</li><li>Channel</li><li>Round Bar</li><li>Seamless Pipe A106B</li><li>Square Tubing</li><li>Rectangular Tubing</li><li>Expanded Metal</li><li>Bar Grating</li>
+</ul>
+</div>
+<div class="product-col">
+<h3>Aluminum</h3>
+<ul>
+<li>Aluminum Angle</li><li>Aluminum Channel</li><li>Aluminum Flat</li><li>Aluminum Square Tubing</li><li>Aluminum Sheet and Plate</li>
+</ul>
+</div>
+<div class="product-col">
+<h3>Stainless Steel</h3>
+<ul>
+<li>Stainless Angle</li><li>Stainless Channel</li><li>Stainless Flat</li><li>Stainless Square Tubing</li><li>Stainless Sheet and Plate</li>
+</ul>
+</div>
+</div>
+<div class="lower-grid">
+<section class="lower-panel">
+<h3>Services Available</h3>
+<ul>
+<li><strong>Delivery</strong></li>
+<li><strong>Laser Tube Cutting Machine</strong> (capable of processing angle, channel, pipe, and square tubing)</li>
+<li><strong>Laser Cutting</strong></li>
+<li><strong>Waterjet Cutting</strong></li>
+<li><strong>Plasma Cutting</strong></li>
+</ul>
+</section>
+<section class="lower-panel">
+<h3>Why Choose Us?</h3>
+<ul>
+<li><strong>Fast-Track Processing</strong></li>
+<li><strong>Rapid Turnarounds</strong></li>
+<li><strong>Zero Delay Delivery</strong></li>
+<li><strong>Exceptional Customer Service and Response</strong></li>
+</ul>
+</section>
+</div>
+<p class="tagline">Your Comprehensive Steel Partner. Superior Service. Delivered.</p>
+</main>
+<footer>
+<strong>PISCES STEEL</strong><br><br>
+Kilgore, Texas · <a href="tel:9039844427">(903) 984-4427</a> · <a href="mailto:sales@piscessteel.com">sales@piscessteel.com</a><br><br>
+© 2026 Pisces Steel. All rights reserved.
+</footer>
+</body>
+</html>
