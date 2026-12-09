@@ -125,6 +125,27 @@ footer strong { color: white; }
  .lower-grid { grid-template-columns:1fr; }
 }
 
+
+/* Subtle steel-blue transitions between major page sections */
+section { position:relative; }
+section + section { border-top:1px solid rgba(180,196,214,.32); }
+.hero + section,
+.products-section + section,
+section + .contact,
+.contact + section {
+  border-top:1px solid rgba(190,205,222,.38);
+  box-shadow: inset 0 5px 12px rgba(7,13,23,.16);
+}
+.products-section {
+  background:linear-gradient(180deg,#172335 0%,#10151e 34%,#10151e 100%);
+  border-top:1px solid rgba(190,205,222,.42);
+  border-bottom:1px solid rgba(190,205,222,.28);
+}
+.contact {
+  border-top:1px solid rgba(190,205,222,.42);
+  box-shadow: inset 0 6px 14px rgba(5,10,18,.2);
+}
+
 </style>
 </head>
 <body>
