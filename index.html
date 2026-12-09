@@ -99,13 +99,39 @@ footer strong { color: white; }
   header { padding: 16px 5%; }
   .logo { font-size: 29px; letter-spacing: 2.5px; }
 }
+
+/* Flyer-inspired product and service layout */
+.products-section { background:#10151e; color:#f7f8fa; }
+.products-section .section-label { color:#eea000; }
+.products-section h2 { text-align:center; font-size:21px; margin:18px 0 14px; }
+.products-section .products-heading { text-align:center; margin-bottom:24px; }
+.products-section .products-subtitle { color:#c1cad5; text-align:center; margin:6px 0 0; }
+.product-grid { display:grid; grid-template-columns:repeat(3,1fr); border:1px solid #405064; margin-bottom:26px; }
+.product-col { min-width:0; }
+.product-col + .product-col { border-left:1px solid #405064; }
+.product-col h3,.lower-panel h3 { background:#173d68; color:#fff; text-align:center; margin:0; padding:13px 10px; font-size:17px; }
+.product-col ul { list-style:none; margin:0; padding:12px 20px 18px; min-height:260px; }
+.product-col li { padding:5px 0; color:#e5e9ef; font-size:14px; line-height:1.35; }
+.lower-grid { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+.lower-panel { border:1px solid #405064; background:#182334; }
+.lower-panel ul { margin:0; padding:17px 24px 20px 42px; }
+.lower-panel li { padding:4px 0; color:#e5e9ef; font-size:14px; line-height:1.5; }
+.lower-panel li strong { color:#fff; }
+.products-tagline { text-align:center; color:#c1cad5; font-style:italic; margin:19px 0 0; font-size:14px; }
+@media(max-width:750px) {
+ .product-grid { grid-template-columns:1fr; }
+ .product-col + .product-col { border-left:0; border-top:1px solid #405064; }
+ .product-col ul { min-height:0; }
+ .lower-grid { grid-template-columns:1fr; }
+}
+
 </style>
 </head>
 <body>
 <header>
   <div class="logo">PISCES <span>STEEL</span></div>
   <nav>
-    <a href="products.html">PRODUCTS &amp; SERVICES</a>
+    <a href="#products">PRODUCTS &amp; SERVICES</a>
     <a href="#why">WHY PISCES</a>
     <a href="#stock">STOCK</a>
     <a href="#contact">CONTACT</a>
@@ -133,6 +159,57 @@ footer strong { color: white; }
 </section>
 
 
+
+
+<section class="products-section" id="products">
+  <div class="products-heading">
+    <div class="section-label">PISCES INC. · KILGORE, TEXAS</div>
+    <h2>PRODUCTS AVAILABLE</h2>
+    <p class="products-subtitle">Your Comprehensive Steel Partner. Superior Service. Delivered.</p>
+  </div>
+  <div class="product-grid">
+    <div class="product-col">
+      <h3>Carbon Steel</h3>
+      <ul>
+        <li>Angle</li><li>Flats</li><li>Plate: A36, 572-50, AR400</li><li>Channel</li><li>Round Bar</li><li>Seamless Pipe A106B</li><li>Square Tubing</li><li>Rectangular Tubing</li><li>Expanded Metal</li><li>Bar Grating</li>
+      </ul>
+    </div>
+    <div class="product-col">
+      <h3>Aluminum</h3>
+      <ul>
+        <li>Aluminum Angle</li><li>Aluminum Channel</li><li>Aluminum Flat</li><li>Aluminum Square Tubing</li><li>Aluminum Sheet and Plate</li>
+      </ul>
+    </div>
+    <div class="product-col">
+      <h3>Stainless Steel</h3>
+      <ul>
+        <li>Stainless Angle</li><li>Stainless Channel</li><li>Stainless Flat</li><li>Stainless Square Tubing</li><li>Stainless Sheet and Plate</li>
+      </ul>
+    </div>
+  </div>
+  <div class="lower-grid">
+    <div class="lower-panel">
+      <h3>Services Available</h3>
+      <ul>
+        <li><strong>Delivery</strong></li>
+        <li><strong>Laser Tube Cutting Machine</strong> (capable of processing angle, channel, pipe, and square tubing)</li>
+        <li><strong>Laser Cutting</strong></li>
+        <li><strong>Waterjet Cutting</strong></li>
+        <li><strong>Plasma Cutting</strong></li>
+      </ul>
+    </div>
+    <div class="lower-panel">
+      <h3>Why Choose Us?</h3>
+      <ul>
+        <li><strong>Fast-Track Processing</strong></li>
+        <li><strong>Rapid Turnarounds</strong></li>
+        <li><strong>Zero Delay Delivery</strong></li>
+        <li><strong>Exceptional Customer Service and Response</strong></li>
+      </ul>
+    </div>
+  </div>
+  <p class="products-tagline">Your Comprehensive Steel Partner. Superior Service. Delivered.</p>
+</section>
 
 <section class="contact" id="contact">
   <div class="contact-layout">
